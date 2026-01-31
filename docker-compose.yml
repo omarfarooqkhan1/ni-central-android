@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  android-build:
+    build: .
+    container_name: central-electronics-build
+    volumes:
+      - ./app/build/outputs/apk:/app/app/build/outputs/apk
+      - gradle-cache:/root/.gradle
+    environment:
+      - GRADLE_OPTS=-Xmx2g -Dorg.gradle.daemon=false
+    command: ./gradlew assembleDebug
+
+volumes:
+  gradle-cache:

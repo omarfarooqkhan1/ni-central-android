@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_height="120dp"
+            android:layout_width="120dp"
+            android:src="@drawable/ic_splash"
+            android:layout_marginTop="40dp" />
+
+        <EditText
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:background="@android:color/transparent"
+            android:hint="Full Name"
+            android:textColorHint="@color/jet_black"
+            android:paddingBottom="8dp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="40dp"
+            android:inputType="textEmailAddress"
+            android:id="@+id/tvFullName" />
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:id="@+id/viewFullName"
+            android:background="#BDBDBD" />
+
+        <TextView
+            android:id="@+id/txtNameError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:layout_marginTop="2dp" />  
+
+        <EditText
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:background="@android:color/transparent"
+            android:hint="Email"
+            android:textColorHint="@color/jet_black"
+            android:paddingBottom="8dp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="40dp"
+            android:inputType="textEmailAddress"
+            android:id="@+id/tvEmail" />
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:id="@+id/viewEmail"
+            android:background="#BDBDBD" />
+
+        <TextView
+            android:id="@+id/txtEmailError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:layout_marginTop="2dp" />  
+
+        <EditText
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:background="@android:color/transparent"
+            android:hint="Password"
+            android:textColorHint="@color/jet_black"
+            android:paddingBottom="8dp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="24dp"
+            android:inputType="textPassword"
+            android:id="@+id/tvPassword" />
+
+        <View
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:id="@+id/viewPassword"
+            android:background="#BDBDBD" />
+
+        <TextView
+            android:id="@+id/txtPasswordError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:layout_marginTop="2dp" />
+
+        <Button
+            android:layout_height="55dp"
+            android:layout_width="match_parent"
+            android:backgroundTint="#00C853"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="32dp"
+            android:id="@+id/btnSignUp"
+            android:text="SIGNUP"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:textColor="#9E9E9E"
+            android:layout_marginTop="20dp"
+            android:text="OR" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoogleSign"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:text="Continue with Google"
+            android:textColor="@android:color/black"
+            android:foreground="@drawable/btn_google_effect"
+            android:backgroundTint="#EEEEEE"
+            app:icon="@drawable/google"
+            app:iconGravity="textStart"
+            app:iconPadding="12dp"
+            app:iconTint="@null"
+            app:cornerRadius="30dp" />
+
+    </LinearLayout>
+
+</ScrollView>
